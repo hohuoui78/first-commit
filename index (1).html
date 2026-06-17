@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Cheat Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f172a, #1e1b4b, #311042);
+            overflow-x: hidden;
+            position: relative;
+            padding: 20px 10px;
+        }
+
+        body::before, body::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            z-index: 0;
+        }
+
+        body::before {
+            width: 300px;
+            height: 300px;
+            background: rgba(99, 102, 241, 0.3);
+            top: 10%;
+            left: 10%;
+        }
+
+        body::after {
+            width: 250px;
+            height: 250px;
+            background: rgba(236, 72, 153, 0.2);
+            bottom: 10%;
+            right: 10%;
+        }
+
+        .glass-container {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 24px;
+            padding: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+        }
+
+        .tabs-nav-container {
+            width: 100%;
+            overflow-x: auto;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            scrollbar-width: none; 
+        }
+        
+        .tabs-nav-container::-webkit-scrollbar {
+            display: none; 
+        }
+
+        .tabs-nav {
+            display: flex;
+            flex-wrap: nowrap;
+            gap: 10px;
+            width: max-content;
+            padding-right: 20px;
+        }
+
+        .tab-btn {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: rgba(255, 255, 255, 0.65);
+            padding: 10px 20px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: all 0.3s ease;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .tab-btn:hover {
+            background: rgba(255, 255, 255, 0.12);
+            color: #fff;
+        }
+
+        .tab-btn.active {
+            background: rgba(255, 255, 255, 0.16);
+            color: #fff;
+            border-color: rgba(255, 255, 255, 0.35);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.08);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .tab-content h2 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .cards-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .cheat-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 18px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .cheat-card h3 {
+            color: #fff;
+            font-size: 19px;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .cheat-card p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 13px;
+            margin-bottom: 16px;
+        }
+
+        .download-btn {
+            display: block;
+            background: linear-gradient(90deg, #6366f1, #a855f7);
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .download-btn:hover {
+            opacity: 0.9;
+            transform: scale(1.02);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glass-container">
+        <!-- Вкладки навигации -->
+        <div class="tabs-nav-container">
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-target="tab1">Читы</button>
+                <button class="tab-btn" data-target="tab2">Популярные</button>
+                <button class="tab-btn" data-target="tab3">С ключом</button>
+                <button class="tab-btn" data-target="tab4">С ROOT</button>
+                <button class="tab-btn" data-target="tab5">Без ROOT</button>
+                <button class="tab-btn" data-target="tab6">Для ПК</button>
+                <button class="tab-btn" data-target="tab7">Для телефонов</button>
+            </div>
+        </div>
+
+        <!-- 1. Вкладка: Читы -->
+        <div id="tab1" class="tab-content active">
+            <h2>Читы</h2>
+            <div class="cards-grid">
+                <div class="cheat-card"><h3>Delta X</h3><p>Официальный APK клиент для Android</p><a href="https://deltaexec.com" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+                <div class="cheat-card"><h3>Arceus X Neo</h3><p>Последняя мобильная версия Neo</p><a href="https://spdmteam.com" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+                <div class="cheat-card"><h3>Arceus X v5</h3><p>Стабильный клиент версии v5</p><a href="https://spdmteam.com" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+                <div class="cheat-card"><h3>Arceus X 3</h3><p>Классический Android-эксплоит v3</p><a href="https://spdmteam.com" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+                <div class="cheat-card"><h3>Codex</h3><p>Мобильный инжектор Codex APK</p><a href="https://codex.lol" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+                <div class="cheat-card"><h3>Solara</h3><p>Актуальный инжектор для Windows</p><a href="https://getsolara.dev" target="_blank" class="download-btn">Скачать Настоящий EXE / ZIP</a></div>
+                <div class="cheat-card"><h3>Fluxus</h3><p>Официальная мобильная версия Fluxus</p><a href="https://fluxteam.net" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+                <div class="cheat-card"><h3>Game Guardian</h3><p>Оригинальный установщик взломщика памяти</p><a href="https://gameguardian.net" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+            </div>
+        </div>
+
+        <!-- 2. Вкладка: Популярные -->
+        <div id="tab2" class="tab-content">
+            <h2>Популярные</h2>
+            <div class="cards-grid">
+                <div class="cheat-card"><h3>Arceus X Neo</h3><p>Самый скачиваемый APK</p><a href="https://spdmteam.com" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+                <div class="cheat-card"><h3>Solara</h3><p>Популярен среди ПК игроков</p><a href="https://getsolara.dev" target="_blank" class="download-btn">Скачать Настоящий EXE / ZIP</a></div>
+                <div class="cheat-card"><h3>Delta X</h3><p>Выбор пользователей смартфонов</p><a href="https://deltaexec.com" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+            </div>
+        </div>
+
+        <!-- 3. Вкладка: С ключом -->
+        <div id="tab3" class="tab-content">
+            <h2>С ключом</h2>
+            <div class="cards-grid">
+                <div class="cheat-card"><h3>Delta X</h3><p>APK с Key System</p><a href="https://deltaexec.com" target="_blank" class="download-btn">Скачать APK</a></div>
+                <div class="cheat-card"><h3>Codex</h3><p>Требуется прохождение Key System</p><a href="https://codex.lol" target="_blank" class="download-btn">Скачать APK</a></div>
+                <div class="cheat-card"><h3>Arceus X Neo</h3><p>Генерация ключа внутри приложения</p><a href="https://spdmteam.com" target="_blank" class="download-btn">Скачать APK</a></div>
+                <div class="cheat-card"><h3>Arceus X 3</h3><p>Проверка ключа при запуске</p><a href="https://spdmteam.com" target="_blank" class="download-btn">Скачать APK</a></div>
+                <div class="cheat-card"><h3>Arceus X v5</h3><p>Система верификации доступа</p><a href="https://spdmteam.com" target="_blank" class="download-btn">Скачать APK</a></div>
+            </div>
+        </div>
+
+        <!-- 4. Вкладка: С ROOT -->
+        <div id="tab4" class="tab-content">
+            <h2>С ROOT</h2>
+            <div class="cards-grid">
+                <div class="cheat-card"><h3>Game Guardian</h3><p>Оригинальный APK (нужен Root доступ)</p><a href="https://gameguardian.net" target="_blank" class="download-btn">Скачать Настоящий APK</a></div>
+            </div>
+        </div>
+
+        <!-- 5. Вкладка: Без ROOT -->
+        <div id="tab5" class="tab-content">
+            <h2>Без ROOT</h2>
+            <div class="cards-grid">
+                <div class="cheat-card"><h3>Delta X</h3><p>Установка APK без прав суперпользователя</p><a href="https://deltaexec.com" target="_blank" class="download-btn">Скачать APK</a></div>
+Arceus X NeoРаботает на любом Android без RootСкачать APKArceus v5Безопасная установка без модификации системыСкачать APKArceus X 3Обычный APK без RootСкачать APKSolaraДля работы на ПК Root не требуетсяСкачать Настоящий EXECodexМобильная версия без Root правСкачать APKДля ПКXenoПрограмма для ОС WindowsСкачать софт для ПКSolaraАктуальный ПК инжектор (.exe / .zip)Скачать Настоящий EXEДля телефоновDelta XУстановочный файл для AndroidСкачать Настоящий APKArceus X NeoМобильный инжектор APKСкачать Настоящий APKArceus X v5Оптимизированный APK под смартфоныСкачать Настоящий APKArceus X 3Мобильный билт v3Скачать Настоящий APKCodexОфициальный APK CodexСкачать Настоящий APKFluxusAndroid-версия Fluxus APKСкачать Настоящий APK// Новый полностью рабочий JS-код для переключения вкладок на мобильных устройствахdocument.querySelectorAll('.tab-btn').forEach(button => {button.addEventListener('click', function() {// Скрываем все вкладки и сбрасываем стили кнопокdocument.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));// Делаем активной текущую кнопку и её контентthis.classList.add('active');const targetId = this.getAttribute('data-target');document.getElementById(targetId).classList.add('active');// Центрируем вкладку в меню прокруткиthis.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });});});
